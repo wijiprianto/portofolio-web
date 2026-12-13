@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-plus-jakarta: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-jetbrains-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #0f172a;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom utility untuk pola halftone radial & scrollbar halus */
+.bg-halftone-radial {
+  background-image: radial-gradient(circle, rgba(37, 99, 235, 0.22) 1.5px, transparent 1.5px);
+}
+
+.bg-halftone-soft {
+  background-image: radial-gradient(circle, rgba(15, 23, 42, 0.14) 1.25px, transparent 1.25px);
+}
+
+.bg-halftone-md {
+  background-size: 16px 16px;
+}
