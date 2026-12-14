@@ -125,31 +125,6 @@ export default async function CaseStudyPage({
           <p className="mt-3 text-lg leading-relaxed text-ink-secondary">
             {project.tagline}
           </p>
-
-          <div className="mt-6 flex flex-wrap items-center gap-3">
-            {caseStudy?.live_url && (
-              <a
-                href={caseStudy.live_url}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-pill bg-ink-black px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-brand-blue"
-              >
-                <span>Live Preview</span>
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-            )}
-            {caseStudy?.github_url && (
-              <a
-                href={caseStudy.github_url}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-pill border border-slate-200 bg-white px-5 py-2.5 text-xs font-semibold text-ink-primary transition hover:border-ink-black"
-              >
-                <Github className="h-3.5 w-3.5" />
-                <span>Source Code</span>
-              </a>
-            )}
-          </div>
         </div>
 
         {/* Hero Preview (Video Demo jika ada, atau Thumbnail Utama) */}

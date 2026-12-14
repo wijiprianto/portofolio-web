@@ -21,7 +21,7 @@ export function Footer({ settings }: FooterProps) {
     : ['GDGoC Tel-U Purwokerto', 'HIMA IF'];
 
   return (
-    <footer className="relative border-t border-slate-200/80 bg-transparent pt-16 text-ink-primary">
+    <footer className="relative z-10 border-t border-slate-200/80 bg-white pt-16 text-ink-primary">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 pb-14 sm:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
